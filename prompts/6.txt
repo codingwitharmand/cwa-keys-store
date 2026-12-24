@@ -1,0 +1,23 @@
+Using Higgsfield MCP and Seedance 2.5, generate two vertical promotional videos for CWA-KEYS.
+
+Video 1:
+A natural smartphone-style demonstration of the keyboard in a developer workspace, including a realistic typing sequence.
+
+Video 2:
+A premium cinematic product teaser featuring macro details, dramatic camera movements and orange lighting.
+
+Requirements:
+- Vertical 9:16 format
+- 5–10 seconds per video, depending on supported durations
+- Consistent product appearance
+- No fake customer testimonials
+- No unverified technical claims
+- No third-party branding
+
+Present the estimated credit cost before generation and wait for approval.
+
+Save the results as:
+- assets/videos/developer-demo.mp4
+- assets/videos/product-teaser.mp4
+
+Show both videos side by side.
