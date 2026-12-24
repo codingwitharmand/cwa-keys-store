@@ -1,0 +1,16 @@
+The hero photograph is approved.
+
+Using Higgsfield MCP, GPT Image 2.5, the original reference and the approved hero photograph, generate four additional product photographs for CWA-KEYS.
+
+1. Product catalog: isolated keyboard on a clean white background.
+2. Product macro: extreme close-up of keycaps and materials with subtle orange lighting.
+3. Developer workspace: keyboard in a premium minimalist coding setup.
+4. Lifestyle: realistic hands typing on the keyboard during a late-night coding session.
+
+Maintain strict product consistency across all images.
+
+Save the outputs under assets/images/ using descriptive filenames.
+
+Show the estimated credit cost where available before generation and wait for approval.
+
+After generation, present all four images alongside the original reference.
