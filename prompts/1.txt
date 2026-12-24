@@ -1,0 +1,9 @@
+Inspect the connected Higgsfield MCP server.
+
+List the available tools for image generation, image editing, video generation, reference image uploads and credit management.
+
+Verify whether GPT Image 2.5 and Seedance 2.5 are available.
+
+Check my current Higgsfield credit balance.
+
+Do not generate anything yet.

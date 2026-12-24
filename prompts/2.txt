@@ -1,0 +1,38 @@
+Act as a creative director and senior full-stack software engineer.
+
+We are launching CWA-KEYS, a fictional premium mechanical keyboard brand from Coding With Armand, targeting software developers and technology enthusiasts.
+
+Use references/keyboard.jpg as the primary product reference.
+
+Brand identity:
+- Brand name: CWA-KEYS
+- Tagline: Built for builders.
+- Premium and minimalist design
+- Charcoal black backgrounds
+- Orange accent color (#FF6B35)
+- Cinematic product photography
+- Developer-oriented visual identity
+
+Deliverables:
+
+1. Five professional product photographs using Higgsfield MCP.
+2. One cinematic 10–15 second product commercial.
+3. Two short vertical promotional videos.
+4. A responsive e-commerce website using React, TypeScript, Vite and Tailwind CSS.
+5. A Java 21 and Spring Boot 4 REST API dedicated exclusively to order management, using Spring Data JPA and H2.
+
+Use GPT Image 2.5 for photographs and Seedance 2.5 for videos if available.
+
+Preserve the exact physical appearance of the keyboard across all generated assets.
+
+The React application must manage product presentation, pricing display, the shopping cart and checkout. Spring Boot must exclusively handle order management.
+
+Before executing anything:
+- Analyze the reference photograph.
+- Define the creative direction.
+- Propose image and video generation prompts.
+- Define the application architecture.
+- Estimate generation credit costs where available.
+- Present an execution plan with clear phases.
+
+Wait for my approval before generating assets or writing application code.
