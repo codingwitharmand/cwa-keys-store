@@ -1,0 +1,55 @@
+Act as a senior frontend engineer and premium e-commerce designer.
+
+Build the CWA-KEYS e-commerce frontend inside frontend/ using:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+Use only the approved images and videos generated through Higgsfield MCP.
+
+If the Higgsfield Website Building workflow is available, use it to assist with the visual composition.
+
+Design:
+- Premium dark aesthetic
+- Orange accents (#FF6B35)
+- Large editorial typography
+- Cinematic hero section
+- Generous spacing
+- Smooth and restrained animations
+- Responsive mobile and desktop layouts
+
+Product:
+- Brand: CWA-KEYS
+- Name: CWA-KEYS Developer Edition
+- Product ID: cwa-keys-01
+- Demonstration price: EUR 149.00
+- Tagline: Built for builders.
+
+Implement:
+1. Navigation bar with cart indicator.
+2. Hero section with product photography and purchase CTA.
+3. Embedded cinematic commercial.
+4. Product photography gallery.
+5. Developer workspace and lifestyle sections.
+6. Product quantity selector.
+7. Shopping cart with quantity management.
+8. Checkout form with customer name, email and delivery address.
+9. Order confirmation interface.
+
+The application must submit orders to POST /api/orders with customer details, product ID and quantity.
+
+The backend will determine the authoritative price and order total.
+
+Use a Vite development proxy for the Spring Boot API running on port 8080.
+
+Do not implement payment processing.
+
+Copy the generated assets into the frontend public assets directory and optimize them for web delivery.
+
+Use only truthful product descriptions. Do not invent customer testimonials or technical specifications.
+
+Install dependencies, build the application and start the development server.
+
+Report the local URL.
