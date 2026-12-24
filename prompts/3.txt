@@ -1,0 +1,23 @@
+The project plan is approved.
+
+Use Higgsfield MCP with GPT Image 2.5 and references/keyboard.jpg to generate a premium hero photograph for CWA-KEYS.
+
+Art direction:
+- Landscape 16:9 format
+- Dark charcoal studio background
+- Dramatic orange rim lighting
+- Three-quarter product angle
+- Realistic materials and textures
+- High-end commercial product photography
+- Negative space on the left for website typography
+- No text, watermarks or additional logos
+
+Preserve the exact keyboard layout, keycap colors and physical appearance.
+
+Generate only one image.
+
+Retrieve the generated asset and save it as assets/images/hero-keyboard.png.
+
+If direct downloading is unavailable, provide the asset URL and download instructions.
+
+Show me the result and wait for approval.
