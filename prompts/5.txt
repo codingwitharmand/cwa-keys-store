@@ -1,0 +1,28 @@
+Use Higgsfield MCP and Seedance 2.5 to create a cinematic 10–15 second product commercial for CWA-KEYS.
+
+Use the approved product photographs as visual references.
+
+Commercial concept: "Every great idea starts with a keystroke."
+
+Storyboard:
+- Scene 1: Cinematic macro shot revealing the keyboard details.
+- Scene 2: A realistic software engineer typing on the keyboard.
+- Scene 3: Dramatic product reveal with controlled orange lighting.
+- Scene 4: Elegant final product shot with negative space for CWA-KEYS branding.
+
+Requirements:
+- Landscape 16:9
+- Smooth cinematic camera movements
+- Realistic physics and materials
+- Strict keyboard consistency
+- No generated text or third-party logos
+
+Present the storyboard, generation prompts and estimated credit cost before execution.
+
+After approval, generate the video and retrieve the result.
+
+If multiple clips are required, assemble them using available local video tools.
+
+Add the CWA-KEYS brand name and "Built for builders" tagline in post-production.
+
+Save the final output as assets/videos/cwa-keys-commercial.mp4.
