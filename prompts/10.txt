@@ -1,0 +1,13 @@
+Using Higgsfield MCP, check my remaining credit balance and retrieve the available generation history for the CWA-KEYS project.
+
+Summarize:
+
+- Number of generated photographs
+- Number of generated videos
+- Models used
+- Number of additional generations or corrections
+- Total credits consumed, based on actual available data
+
+List all final assets used in the React website.
+
+Do not invent missing costs or generation information.

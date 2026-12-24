@@ -1,0 +1,19 @@
+Verify the complete integration between the CWA-KEYS React frontend and Spring Boot order API.
+
+Ensure:
+- All Higgsfield-generated images and videos load correctly.
+- The shopping cart updates correctly.
+- The checkout form validates user input.
+- Orders are successfully submitted to POST /api/orders.
+- The backend calculates the authoritative order total.
+- The confirmation page displays the actual order reference.
+- Orders are persisted in H2.
+- Invalid orders return meaningful validation errors.
+- The frontend works on mobile and desktop.
+- React builds successfully and all Maven tests pass.
+
+Use browser automation if available. Otherwise, test the API directly and report which visual checks require manual testing.
+
+Fix confirmed issues without changing the approved CWA-KEYS visual identity.
+
+Provide the commands and URLs required to demonstrate the complete application.
