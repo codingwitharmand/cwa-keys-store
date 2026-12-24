@@ -1,0 +1,56 @@
+Act as a senior Java backend engineer.
+
+Create a standalone order management REST API for CWA-KEYS inside backend/.
+
+Technology stack:
+- Java 21
+- Spring Boot 4
+- Maven
+- Spring Web
+- Spring Data JPA
+- Jakarta Bean Validation
+- H2 Database with file-based persistence
+- JUnit
+
+Responsibilities:
+The backend must exclusively manage orders. It must not serve the React frontend, marketing assets or website content.
+
+Implement:
+- OrderController
+- OrderService
+- OrderRepository
+- Order entity
+- Request and response DTOs
+- Global exception handler
+- OrderStatus enum with PENDING status
+
+API endpoints:
+
+POST /api/orders
+- Accept customer name, email, delivery address, product ID and quantity.
+- Validate customer information and quantity.
+- Accept only the known product ID: cwa-keys-01.
+- Determine the authoritative unit price server-side: EUR 149.00.
+- Calculate the total using BigDecimal.
+- Persist the order with a unique, unpredictable public reference, timestamp and PENDING status.
+- Return HTTP 201 with the order confirmation.
+
+GET /api/orders/{reference}
+- Retrieve only non-sensitive order confirmation details.
+- Return 404 when the reference does not exist.
+
+Requirements:
+- Constructor injection
+- Clear separation of responsibilities
+- Transactional order creation
+- Structured error responses
+- No payment processing
+- No authentication for this local demonstration
+- No public H2 console
+- Automated tests for order creation, validation and price calculation
+
+Match the API contract expected by the existing React frontend.
+
+Run all Maven tests, fix failures and start the API on port 8080.
+
+Report the endpoints and test results.
